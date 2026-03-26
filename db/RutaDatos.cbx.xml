@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="RutaDatos">
+		<CBX_INST_ENTRY INSTANCE_NAME="|RiscV|RAM:RAM_component|RAM_cell:i0_ram_cell|altsyncram:memory_rtl_0" CBX_FILE_NAME="altsyncram_6ec1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RiscV|RAM:RAM_component|RAM_cell:i2_ram_cell|altsyncram:memory_rtl_0" CBX_FILE_NAME="altsyncram_6ec1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RiscV|RutaDatos:i_RutaDatos|ALU:ALUi|SumadorRestadorALU:i2|lpm_add_sub:Add1" CBX_FILE_NAME="add_sub_8ri.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RiscV|RAM:RAM_component|RAM_cell:i1_ram_cell|altsyncram:memory_rtl_0" CBX_FILE_NAME="altsyncram_6ec1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|RiscV|RAM:RAM_component|RAM_cell:i3_ram_cell|altsyncram:memory_rtl_0" CBX_FILE_NAME="altsyncram_6ec1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

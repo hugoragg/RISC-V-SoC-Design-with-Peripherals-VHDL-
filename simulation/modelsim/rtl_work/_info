@@ -1,0 +1,615 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\hugor\OneDrive\Escritorio\ICAI 1\ICAI 2.1\Sistemas Digitales II\Laboratorio\Ruta de Datos\simulation\modelsim
+Ealu
+Z1 w1712852038
+Z2 DPx4 ieee 11 numeric_std 0 22 O3PF8EB`?j9=z7KT`fn941
+Z3 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z4 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z5 dC:\Users\hugor\OneDrive\Escritorio\ICAI 1\ICAI 2.1\Sistemas Digitales II\Laboratorio\Ruta de Datos\simulation\modelsim
+Z6 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ALU.vhd
+Z7 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ALU.vhd
+l0
+L5
+VSBH`6kBdXnO_V_6l_TY7;0
+Z8 OV;C;10.1d;51
+31
+Z9 !s108 1713882938.615000
+Z10 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ALU.vhd|
+Z11 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ALU.vhd|
+Z12 o-93 -work work -O0
+Z13 tExplicit 1
+!s100 ZG_SUOh6j;l3Xd6YfF1?j3
+!i10b 1
+Abehavioral
+Z14 DEx4 work 14 multiplexoralu 0 22 mX@TQKJ[U6VWj@;ekPK1m2
+Z15 DEx4 work 18 comparadorigualalu 0 22 3dFmCg<R4nl[R]aU3iTK:0
+Z16 DEx4 work 13 comparadoralu 0 22 BR_aJLUD0bN@IIUafz`7`2
+Z17 DPx4 ieee 18 std_logic_unsigned 0 22 RYmj;=TK`k=k>D@Cz`zoB3
+Z18 DPx4 ieee 15 std_logic_arith 0 22 4`Y?g_lkdn;7UL9IiJck01
+Z19 DEx4 work 18 sumadorrestadoralu 0 22 _XYn?clQRMW6d`GjOjIeD2
+Z20 DEx4 work 17 extensionsignoalu 0 22 I@C91mCXncgj1O7L_J^823
+R2
+R3
+R4
+Z21 DEx4 work 3 alu 0 22 SBH`6kBdXnO_V_6l_TY7;0
+l24
+L19
+VO8QfmX5UiS0Z7J0IS3E381
+R8
+31
+R9
+R10
+R11
+R12
+R13
+!s100 onWYdV033B=9hOQ;]l[NZ0
+!i10b 1
+Ebanco_registros
+Z22 w1712855367
+R2
+R3
+R4
+R5
+Z23 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Banco_Registros.vhd
+Z24 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Banco_Registros.vhd
+l0
+L5
+V4iZZ6II]]j^=5Wc2O5K3W0
+R8
+31
+Z25 !s108 1713882938.315000
+Z26 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Banco_Registros.vhd|
+Z27 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Banco_Registros.vhd|
+R12
+R13
+!s100 YLKN00TI@Z^oolI2=`K]61
+!i10b 1
+Abehavioral
+R2
+R3
+R4
+Z28 DEx4 work 15 banco_registros 0 22 4iZZ6II]]j^=5Wc2O5K3W0
+l22
+L19
+V:=l`UEKMW3ZFIgFmS7Smn0
+R8
+31
+R25
+R26
+R27
+R12
+R13
+!s100 KTZkg[?8SbE86iU`Bb0;Y3
+!i10b 1
+Ecomparadoralu
+Z29 w1712851956
+R3
+R4
+R5
+Z30 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorALU.vhd
+Z31 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorALU.vhd
+l0
+L4
+VBR_aJLUD0bN@IIUafz`7`2
+R8
+31
+Z32 !s108 1713882938.084000
+Z33 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorALU.vhd|
+Z34 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorALU.vhd|
+R12
+R13
+!s100 3nHEmjkYIlFPi[bGgYHRP2
+!i10b 1
+Abehavioral
+R3
+R4
+R16
+l14
+L12
+VLcSzlj<KPgm:n<6B9CB_b0
+R8
+31
+R32
+R33
+R34
+R12
+R13
+!s100 RGg;JSJh5Lnkl<MJ>kZnf2
+!i10b 1
+Ecomparadorigualalu
+Z35 w1712855411
+R3
+R4
+R5
+Z36 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorIgualALU.vhd
+Z37 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorIgualALU.vhd
+l0
+L4
+V3dFmCg<R4nl[R]aU3iTK:0
+R8
+31
+Z38 !s108 1713882938.198000
+Z39 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorIgualALU.vhd|
+Z40 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorIgualALU.vhd|
+R12
+R13
+!s100 17KY9TY15n>jS>7ARWi;A3
+!i10b 1
+Abehavioral
+R3
+R4
+R15
+l15
+L14
+V]OO<fkN9zeOUTJl5ooo=;3
+R8
+31
+R38
+R39
+R40
+R12
+R13
+!s100 OR`V@a<FUR?Ik5X`SUGQK1
+!i10b 1
+Eextensionsignoalu
+R35
+R3
+R4
+R5
+Z41 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ExtensionSignoALU.vhd
+Z42 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ExtensionSignoALU.vhd
+l0
+L4
+VI@C91mCXncgj1O7L_J^823
+R8
+31
+Z43 !s108 1713882938.141000
+Z44 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ExtensionSignoALU.vhd|
+Z45 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ExtensionSignoALU.vhd|
+R12
+R13
+!s100 8PEo]20c6^oKF_7^bdD[R2
+!i10b 1
+Abehavioral
+R3
+R4
+R20
+l16
+L15
+VBKI@kNOXPfn:cQ^LHOo>h0
+R8
+31
+R43
+R44
+R45
+R12
+R13
+!s100 44G@8^cNbSM4jm:@kQzV22
+!i10b 1
+Einmgen
+Z46 w1712853407
+R2
+R3
+R4
+R5
+Z47 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/InmGen.vhd
+Z48 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/InmGen.vhd
+l0
+L5
+V[[[nK?=I:3m<J7CgSDJZ82
+R8
+31
+Z49 !s108 1713882938.376000
+Z50 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/InmGen.vhd|
+Z51 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/InmGen.vhd|
+R12
+R13
+!s100 ?k9jg@dJG8J<8jT_^az=`0
+!i10b 1
+Abehavioral
+R2
+R3
+R4
+Z52 DEx4 work 6 inmgen 0 22 [[[nK?=I:3m<J7CgSDJZ82
+l27
+L14
+V2D2YM_zG2NEIB;]RN?8^F1
+R8
+31
+R49
+R50
+R51
+R12
+R13
+!s100 Xhf@jE8P^o:OVC>aPR3dC2
+!i10b 1
+Emaquinaestados
+Z53 w1713865608
+R2
+R3
+R4
+R5
+Z54 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MaquinaEstados.vhd
+Z55 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MaquinaEstados.vhd
+l0
+L5
+VLG74TVIzb?o;lMAf>j`N=0
+R8
+31
+Z56 !s108 1713882938.495000
+Z57 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MaquinaEstados.vhd|
+Z58 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MaquinaEstados.vhd|
+R12
+R13
+!s100 iP`0@5G=fQA<eLzb7QYah0
+!i10b 1
+Abehavioral
+R2
+R3
+R4
+Z59 DEx4 work 14 maquinaestados 0 22 LG74TVIzb?o;lMAf>j`N=0
+l43
+L34
+VO`QYgWX_IfL0gjR1jf<X53
+R8
+31
+R56
+R57
+R58
+R12
+R13
+!s100 ngilzNfRnPIhUXTJQBozl1
+!i10b 1
+Emultiplexoralu
+Z60 w1712855410
+R2
+R3
+R4
+R5
+Z61 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MultiplexorALU.vhd
+Z62 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MultiplexorALU.vhd
+l0
+L5
+VmX@TQKJ[U6VWj@;ekPK1m2
+R8
+31
+Z63 !s108 1713882937.907000
+Z64 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MultiplexorALU.vhd|
+Z65 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MultiplexorALU.vhd|
+R12
+R13
+!s100 8zT0IST[>j6ia0T6[<:B:3
+!i10b 1
+Abehavioral
+R2
+R3
+R4
+R14
+l23
+L20
+Vndz3L`cL5486Mb^0M1bQY3
+R8
+31
+R63
+R64
+R65
+R12
+R13
+!s100 [iWa80U0m:_IalERDnj3f1
+!i10b 1
+Eram
+Z66 w1713861726
+R2
+R3
+R4
+R5
+Z67 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM.vhd
+Z68 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM.vhd
+l0
+L5
+VS0zeC07HBISM`QLl@H=Hb0
+R8
+31
+Z69 !s108 1713882938.680000
+Z70 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM.vhd|
+Z71 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM.vhd|
+R12
+R13
+!s100 elzFK[JjG3hZWR93_R7J81
+!i10b 1
+Abehavioral
+R17
+R18
+Z72 DEx4 work 8 ram_cell 0 22 A`5WVc>@ICD=gOgSaSZ_S1
+R2
+R3
+R4
+Z73 DEx4 work 3 ram 0 22 S0zeC07HBISM`QLl@H=Hb0
+l39
+L18
+VnP4OVI<`5hB`0bm5SPHZD1
+R8
+31
+R69
+R70
+R71
+R12
+R13
+!s100 oK0ofbQ]=cY09e[Z29dWo1
+!i10b 1
+Eram_cell
+Z74 w1713861646
+R17
+R18
+R2
+R3
+R4
+R5
+Z75 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM_cell.vhd
+Z76 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM_cell.vhd
+l0
+L7
+VA`5WVc>@ICD=gOgSaSZ_S1
+R8
+31
+Z77 !s108 1713882938.554000
+Z78 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM_cell.vhd|
+Z79 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM_cell.vhd|
+R12
+R13
+!s100 hf:io9eN:keefT<IEn^lL3
+!i10b 1
+Abehavioral
+R17
+R18
+R2
+R3
+R4
+R72
+l22
+L18
+VJ@m]l;<7eLTbo;g3<LY[50
+R8
+31
+R77
+R78
+R79
+R12
+R13
+!s100 8XL8hM=RLB[W;WeM@4<[i2
+!i10b 1
+Eregistro
+Z80 w1712853590
+R2
+R3
+R4
+R5
+Z81 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Registro.vhd
+Z82 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Registro.vhd
+l0
+L5
+VVSIhE=>hJXZlbj_`QW^f;0
+R8
+31
+Z83 !s108 1713882938.435000
+Z84 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Registro.vhd|
+Z85 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Registro.vhd|
+R12
+R13
+!s100 W4Mo;c5b8V<Ff:5Z8HZYg1
+!i10b 1
+Abehavioral
+R2
+R3
+R4
+Z86 DEx4 work 8 registro 0 22 VSIhE=>hJXZlbj_`QW^f;0
+l18
+L16
+V?<UNgPRG8P6XA[g4fQbme1
+R8
+31
+R83
+R84
+R85
+R12
+R13
+!s100 S52B`4OLAI>L=OXK7cSOX3
+!i10b 1
+Eriscv
+Z87 w1713881923
+R2
+R3
+R4
+R5
+Z88 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RiscV.vhd
+Z89 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RiscV.vhd
+l0
+L5
+VoZbQg7;aC7DeQ?JEh8c;A1
+R8
+31
+Z90 !s108 1713882938.803000
+Z91 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RiscV.vhd|
+Z92 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RiscV.vhd|
+R12
+R13
+!s100 Nk[LfHCFb_=kJKcSDK^Yj1
+!i10b 1
+Astructural
+R73
+Z93 DEx4 work 9 rutadatos 0 22 n5:IGMBM^:N>>=]7F4e;M0
+R59
+R2
+R3
+R4
+DEx4 work 5 riscv 0 22 oZbQg7;aC7DeQ?JEh8c;A1
+l37
+L14
+VYkPCXUGi2WICGAG:G0<1Z2
+R8
+31
+R90
+R91
+R92
+R12
+R13
+!s100 bkWf0QC8hl`6]ddMl^5IF3
+!i10b 1
+Eriscv_testbench
+Z94 w1713882811
+R2
+R3
+R4
+R5
+Z95 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/riscV_testbench.vhd
+Z96 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/riscV_testbench.vhd
+l0
+L5
+VaY]n7JVFTBnHe?]00>ZfM0
+!s100 2_]BOJC5DLUmJ[Q1FJ<DY0
+R8
+31
+!i10b 1
+Z97 !s108 1713882938.862000
+Z98 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/riscV_testbench.vhd|
+Z99 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/riscV_testbench.vhd|
+R12
+R13
+Abehavioral
+R2
+R3
+R4
+DEx4 work 15 riscv_testbench 0 22 aY]n7JVFTBnHe?]00>ZfM0
+l19
+L8
+VF76I<Lc?dU14`9Q<PKXU70
+!s100 _j;z;CANM[:JYzmG04QRo0
+R8
+31
+!i10b 1
+R97
+R98
+R99
+R12
+R13
+Erom
+Z100 w1712852516
+R2
+R3
+R4
+R5
+Z101 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ROM.vhd
+Z102 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ROM.vhd
+l0
+L5
+VQLk;hG03@R<LZ_[EeS:E30
+R8
+31
+Z103 !s108 1713882938.255000
+Z104 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ROM.vhd|
+Z105 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ROM.vhd|
+R12
+R13
+!s100 :bgaeIJS6f9DbQgZlBI0I1
+!i10b 1
+Artl
+R2
+R3
+R4
+Z106 DEx4 work 3 rom 0 22 QLk;hG03@R<LZ_[EeS:E30
+l30
+L15
+V94M8Yg=0KalDjeXz^^;eO0
+R8
+31
+R103
+R104
+R105
+R12
+R13
+!s100 _9beLG8AzB[UfZjdoVgdO1
+!i10b 1
+Erutadatos
+Z107 w1713882187
+R2
+R3
+R4
+R5
+Z108 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RutaDatos.vhd
+Z109 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RutaDatos.vhd
+l0
+L5
+Vn5:IGMBM^:N>>=]7F4e;M0
+R8
+31
+Z110 !s108 1713882938.744000
+Z111 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RutaDatos.vhd|
+Z112 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RutaDatos.vhd|
+R12
+R13
+!s100 Ko9ei@DZ]8@No[FTzW:@O0
+!i10b 1
+Astructural
+R21
+R28
+R52
+R106
+R86
+R2
+R3
+R4
+R93
+l74
+L32
+V>Gkm[AeUmk2k2@?bMZP_m2
+R8
+31
+R110
+R111
+R112
+R12
+R13
+!s100 Mh0e41050SRiNjol:hW]E3
+!i10b 1
+Esumadorrestadoralu
+Z113 w1712851914
+R17
+R18
+R3
+R4
+R5
+Z114 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/SumadorRestadorALU.vhd
+Z115 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/SumadorRestadorALU.vhd
+l0
+L6
+V_XYn?clQRMW6d`GjOjIeD2
+R8
+31
+Z116 !s108 1713882938.017000
+Z117 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/SumadorRestadorALU.vhd|
+Z118 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/SumadorRestadorALU.vhd|
+R12
+R13
+!s100 NH[BVB8m3mlM8El>@6A>]0
+!i10b 1
+Abehavioral
+R17
+R18
+R3
+R4
+R19
+l21
+L19
+VQXN88==]PiX6lDO9e5kMM0
+R8
+31
+R116
+R117
+R118
+R12
+R13
+!s100 9mlc7nn^le^UMeEiNJVkZ3
+!i10b 1

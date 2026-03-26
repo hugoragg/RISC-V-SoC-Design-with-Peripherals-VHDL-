@@ -1,0 +1,94 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+entity RiscV is
+	generic(
+		gen_w : integer := 32);
+	port(
+	clk : in std_logic;
+	reset_n : in std_logic;
+	dato_valido : in std_logic;
+
+	r_data: in std_logic_vector(gen_w-1 downto 0); --(din)
+	addr : out std_logic_vector(gen_w-1 downto 0);
+	w_data : out std_logic_vector(gen_w-1 downto 0); --(dOUT)
+	
+	
+	tipo_acc_risc : out std_logic_vector(1 downto 0);
+	l_u_risc: out std_logic;
+	we_risc: out std_logic;
+	re: out std_logic);
+	
+	end RiscV;
+	
+architecture structural of RiscV is
+
+signal ir_out : std_logic_vector(gen_w-1 downto 0);
+signal m_pc : std_logic_vector(1 downto 0);
+signal wr_pc : std_logic;
+signal m_alu_a : std_logic_vector(1 downto 0);
+signal m_alu_b : std_logic_vector(1 downto 0); 
+signal alu_op : std_logic_vector(3 downto 0);
+signal en_ir : std_logic;
+signal tipo_inst : std_logic_vector(2 downto 0); 
+signal m_banco : std_logic_vector(1 downto 0); 
+signal en_banco : std_logic;
+signal wr_pc_cond : std_logic;
+signal m_ram : std_logic;
+signal m_shamt : std_logic;
+signal mask_b0 : std_logic;
+
+
+begin
+
+
+
+i_Cont : entity work.Control
+port map(
+	 clk => clk, --ok 
+	 reset_n => reset_n,--ok 
+	 dato_valido => dato_valido,
+	 we_ram => we_risc,--ok --ok 
+	 tipo_acc => tipo_acc_risc,
+	 l_u => l_u_risc,--ok 
+	 mask_b0 => mask_b0,--ok 
+	 ir_out => ir_out,--ok 
+	 m_pc => m_pc,--ok 
+	 wr_pc => wr_pc,--ok 
+	 m_alu_a => m_alu_a, --ok 
+	 m_alu_b => m_alu_b,--ok 
+	 m_shamt => m_shamt, --ok 
+	 alu_op => alu_op,--ok 
+	 en_ir => en_ir,--ok 
+	 tipo_inst => tipo_inst,--ok 
+	 wr_pc_cond => wr_pc_cond,--ok 
+	 m_ram => m_ram, --ok 
+	 m_banco => m_banco,--ok 
+	 re => re,
+	 en_banco => en_banco);--ok 
+	 
+i_RutaDatos : entity work.RutaDatos
+port map(
+	clk => clk,  --ok
+	 reset_n => reset_n, --ok
+	m_alu_a => m_alu_a, --ok
+	m_alu_b  => m_alu_b, --ok
+	wr_pc => wr_pc, --ok
+	wr_pc_cond  => wr_pc_cond, --ok
+	m_pc  => m_pc, --ok
+	en_ir  => en_ir, --ok
+	tipo_inst  => tipo_inst, --ok
+	mask_b0  => mask_b0, --ok
+	m_banco  => m_banco, --ok
+	en_banco  => en_banco, --ok
+	alu_op  => alu_op, --ok
+	m_shamt  => m_shamt, --ok
+ 	m_ram  => m_ram, --ok
+	ir_out  => ir_out, --ok
+	d_out  => w_data, -- ok
+	addr  => addr, --ok
+	d_out_ram  => r_data); --ok
+	 
+	
+end structural;

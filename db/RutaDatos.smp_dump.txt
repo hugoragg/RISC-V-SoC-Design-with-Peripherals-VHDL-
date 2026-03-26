@@ -1,0 +1,18 @@
+
+State Machine - |RiscV|MaquinaEstados:i_Control|estado_act
+Name estado_act.inm estado_act.jalr estado_act.jal estado_act.Arit4 estado_act.lw5 estado_act.sw4 estado_act.lw4 estado_act.lui3 estado_act.lwsw3 estado_act.auipc3 estado_act.Arit3 estado_act.SalCond estado_act.Decod estado_act.Fetch estado_act.Reset 
+estado_act.Reset 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+estado_act.Fetch 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+estado_act.Decod 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+estado_act.SalCond 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+estado_act.Arit3 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+estado_act.auipc3 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+estado_act.lwsw3 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+estado_act.lui3 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+estado_act.lw4 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+estado_act.sw4 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+estado_act.lw5 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+estado_act.Arit4 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+estado_act.jal 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+estado_act.jalr 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+estado_act.inm 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 

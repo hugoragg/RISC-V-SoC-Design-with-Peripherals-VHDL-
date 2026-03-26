@@ -1,0 +1,231 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do RutaDatos_run_msim_rtl_vhdl.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MultiplexorALU.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity MultiplexorALU
+# -- Compiling architecture behavioral of MultiplexorALU
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/SumadorRestadorALU.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Compiling entity SumadorRestadorALU
+# -- Compiling architecture behavioral of SumadorRestadorALU
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorALU.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ComparadorALU
+# -- Compiling architecture behavioral of ComparadorALU
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ExtensionSignoALU.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ExtensionSignoALU
+# -- Compiling architecture behavioral of ExtensionSignoALU
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ComparadorIgualALU.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity ComparadorIgualALU
+# -- Compiling architecture behavioral of ComparadorIgualALU
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ROM.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity ROM
+# -- Compiling architecture rtl of ROM
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Banco_Registros.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity Banco_Registros
+# -- Compiling architecture Behavioral of Banco_Registros
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/InmGen.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity InmGen
+# -- Compiling architecture Behavioral of InmGen
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/Registro.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity Registro
+# -- Compiling architecture behavioral of Registro
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/MaquinaEstados.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity MaquinaEstados
+# -- Compiling architecture behavioral of MaquinaEstados
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM_cell.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Compiling entity RAM_cell
+# -- Compiling architecture behavioral of RAM_cell
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/ALU.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity ALU
+# -- Compiling architecture behavioral of ALU
+# -- Loading entity ExtensionSignoALU
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading entity SumadorRestadorALU
+# -- Loading entity ComparadorALU
+# -- Loading entity ComparadorIgualALU
+# -- Loading entity MultiplexorALU
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RAM.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity RAM
+# -- Compiling architecture behavioral of RAM
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading entity RAM_cell
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RutaDatos.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity RutaDatos
+# -- Compiling architecture structural of RutaDatos
+# -- Loading entity Registro
+# -- Loading entity ROM
+# -- Loading entity InmGen
+# -- Loading entity Banco_Registros
+# -- Loading entity ALU
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/RiscV.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity RiscV
+# -- Compiling architecture structural of RiscV
+# -- Loading entity MaquinaEstados
+# -- Loading entity RutaDatos
+# -- Loading entity RAM
+# 
+# vcom -93 -work work {C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2.1/Sistemas Digitales II/Laboratorio/Ruta de Datos/riscV_testbench.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity RiscV_testbench
+# -- Compiling architecture behavioral of RiscV_testbench
+# 
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneii -L rtl_work -L work -voptargs="+acc"  RiscV_testbench
+# vsim -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneii -L rtl_work -L work -voptargs=\"+acc\" -t 1ps RiscV_testbench 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.riscv_testbench(behavioral)
+# Loading work.riscv(structural)
+# Loading work.maquinaestados(behavioral)
+# Loading work.rutadatos(structural)
+# Loading work.registro(behavioral)
+# Loading work.rom(rtl)
+# Loading work.inmgen(behavioral)
+# Loading work.banco_registros(behavioral)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading work.alu(behavioral)
+# Loading work.extensionsignoalu(behavioral)
+# Loading work.sumadorrestadoralu(behavioral)
+# Loading work.comparadoralu(behavioral)
+# Loading work.comparadorigualalu(behavioral)
+# Loading work.multiplexoralu(behavioral)
+# Loading work.ram(behavioral)
+# Loading work.ram_cell(behavioral)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i3_ram_cell
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i3_ram_cell
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i2_ram_cell
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i2_ram_cell
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i1_ram_cell
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i1_ram_cell
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i0_ram_cell
+# ** Warning: CONV_INTEGER: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, and it has been converted to 0.
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/RAM_component/i0_ram_cell
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 10 ns  Iteration: 0  Instance: /riscv_testbench/i1/i_RutaDatos/ROM
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 10 ns  Iteration: 0  Instance: /riscv_testbench/i1/i_RutaDatos/Banco_Reg
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 10 ns  Iteration: 0  Instance: /riscv_testbench/i1/i_RutaDatos/Banco_Reg
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 10 ns  Iteration: 2  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 10 ns  Iteration: 2  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 10 ns  Iteration: 3  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 10 ns  Iteration: 3  Instance: /riscv_testbench/i1/i_RutaDatos/ALUi/i2
+# Break key hit 
+# Simulation stop requested.

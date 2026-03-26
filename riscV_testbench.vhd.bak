@@ -1,0 +1,35 @@
+use library ieee.std_logic.all;
+use library ieee.std.numeric_std.all;
+
+entity RiscV_testbench is 
+end entity RiscV_testbench;
+
+architecture behavioral of riscV_testbench is
+signal reset_n: std_logic;
+signal clk: std_logic: = '0';
+component RIscV
+port(
+	clk: in std_logic;
+	reset_n: in std_logic
+);
+end component RiscV;
+
+begin
+
+	i1: component.RiscV
+	port map(
+	reset_n=> reset_n,
+	clk=>clk
+	);
+	
+	reset_n<='0';
+	clk<=not(clk) after 10 ns;
+	
+	process(clk, reset_n)
+	begin
+		wait for 15 ns;
+		reset_n ='1';
+		
+	end process;
+	
+end behavioral;
